@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 30px;
+       } 
+       .logo-parent{
+            width: 10%;
+       }
+       .navbar-links{
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+       }
+       .navbar-links a{
+            color: blue;
+            text-decoration: none;
+            font-size: 1.3rem;
+       }
+       .lets-talk{
+        background-color: black;
+        color: white;
+        padding: 10px;
+        width: 8%;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 25px;
+       }
+       .lets-talk:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+       }
+       .web-developer-container{
+        font-family: sans-serif;
+        background-color: #0b4e4e22;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:2% 5%;
+       }
+       .web-developer{
+        width: 40%;
+       }
+       .web-developer h1{
+        font-size: 2.3rem;
+       }
+       .web-developer p{
+        text-align: justify;
+       }
+       .my-profile{
+        width: 40%;
+       }
+       .web-developer-links a{
+        background-color:cadetblue;
+        color: white;
+        padding: 10px 15px;
+        text-decoration: none;
+        border-radius: 25px; 
+        margin:0px 10px ;
+       }
+       .web-developer-links a:hover{
+        background-color: black;
+        color: white;
+       }
+     .About-me-container {
+    font-family: sans-serif;
+    background-color: #0b4e4e22; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 5%;
+
+}
+.About-me h1 {
+    font-size: 2.3rem;
+    color: #00adb9; 
+}
+.About-me h2 {
+    font-size: 2.3rem;
+    color: #00adb9; 
+}
+
+
+
+.About-me {
+    width: 40%;
+}
+
+.About-me h1 {
+    font-size: 2.3rem;
+}
+
+.About-me p {
+    text-align: justify;
+}
+
+.my-profile {
+    width: 40%;
+}
+
+       
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="" class="logo-parent">
+            <img src="wp13933266-gojo-vs-sukuna-manga-wallpapers.png" width="50px" height="50px" alt="">
+        </a>
+        <div class="navbar-links">
+            <a href="">Home</a>
+            <a href="">About Us</a>
+            <a href="">Services</a>
+            <a href="">Skill</a>
+            <a href="">Work</a>
+            <a href="">Pricing</a>
+            <a href="">Testimonial</a>
+        </div>
+        <a href="" class="lets-talk">Lets Talk</a>
+    </nav>
+
+    <div class="web-developer-container">
+        <div class="web-developer">
+            <h1>Hey! I am a web developer</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, totam magnam est eligendi vitae illo ex, commodi ad</p>
+            <div class="web-developer-links">
+                <a href="">LEARN MORE</a>
+                <a href="">HIRE ME</a>
+            </div>
+        </div>
+        <img class="my-profile" src="https://live.designtocodes.com/OnePage/NextGenAppsPro/assets/images/Hero_right_img.png" alt="">
+    </div>
+   <div class="About-me-container">
+    <img class="my-profile" src="https://live.designtocodes.com/OnePage/NextGenAppsPro/assets/images/about_left_img.png" alt="">
+    <div class="About-me">
+        <h1>I am a Passionate Web Designer</h1>
+        <p>I specialize in building responsive and dynamic websites that bring ideas to life.  
+With a strong passion for clean design and efficient code, I focus on creating user-friendly experiences.  
+From front-end visuals to back-end logic, I ensure everything works smoothly.  
+I love exploring new technologies and improving my skills every day.  
+Let’s create something impactful together!</p>
+        <h2> Smart Work</h2>
+        <p>
+            <p>
+Design is more than just colors and layouts — it’s about telling a story.  
+I craft modern, visually appealing interfaces that connect with users.  
+Each design I create balances creativity with usability and clarity.  
+My goal is to turn ideas into elegant digital experiences.  
+Every project is a chance to design something unique and inspiring.
+</p>
+
+        </p>
+    </div>
+</div>
+
+</body>
+
+</html>   background-color: aquamarine; 
